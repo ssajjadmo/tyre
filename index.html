@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESSKAY TRADING | Multi-Brand Tyre Dealer in Trichy</title>
+<meta name="description" content="Esskay Trading — multi-brand tyre dealer in Trichy for Car, Bike, Truck, Tractor & OTR vehicles. CEAT, Apollo, JK Tyre, Michelin, Metro. Free fitting, genuine tyres, 8+ years experience. WhatsApp for instant quote.">
+<meta name="keywords" content="tyre shop Trichy, car tyres Trichy, bike tyres Trichy, truck tyres Trichy, CEAT tyres Trichy, Apollo tyres Trichy, JK Tyre Trichy, tractor tyres Trichy, OTR tyres Trichy">
+<meta property="og:title" content="ESSKAY TRADING | Multi-Brand Tyre Dealer in Trichy">
+<meta property="og:description" content="Car, Bike, Truck, Tractor & OTR tyres. CEAT, Apollo, JK Tyre, Michelin, Metro. Free fitting & genuine products.">
+<meta property="og:type" content="business.business">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoPartsStore",
+  "name": "Esskay Trading",
+  "image": "https://esskaytrading.netlify.app/logo.png",
+  "telephone": "+919443707405",
+  "priceRange": "₹₹",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "No.4, Opp G Corner, Chennai Bye Pass Road, Subramaniapuram, TVS Tollgate",
+    "addressLocality": "Tiruchirappalli",
+    "addressRegion": "Tamil Nadu",
+    "postalCode": "620020",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 10.790223, "longitude": 78.699228 },
+  "openingHours": "Mo-Sa 09:30-20:00"
+}
+</script>
+<style>
+  :root{
+    --asphalt:#17181c;
+    --asphalt-2:#212227;
+    --rubber:#2b2c32;
+    --amber:#f5a623;
+    --amber-dim:#c9860f;
+    --chalk:#f4f2ec;
+    --chalk-dim:#e7e3d8;
+    --steel:#9a9da5;
+    --ink:#1a1a1a;
+    --ok:#4caf7d;
+    --radius:2px;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Work Sans', sans-serif;
+    background:var(--chalk);
+    color:var(--ink);
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.eyebrow,.spec-label{font-family:'Oswald', sans-serif; text-transform:uppercase;}
+  a{color:inherit; text-decoration:none;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 24px;}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important; transition:none !important;} }
+
+  /* Tyre-spec label device: mimics sidewall notation, e.g. 185 / 65 R15 */
+  .spec-label{
+    display:inline-flex; align-items:baseline; gap:6px;
+    font-family:'Space Mono', monospace;
+    font-size:13px; letter-spacing:.04em;
+    color:var(--amber);
+    font-weight:700;
+  }
+  .spec-label .slash{color:var(--steel); font-weight:400;}
+
+  /* Tread pattern divider */
+  .tread{
+    height:14px;
+    background-image: repeating-linear-gradient(115deg, var(--amber) 0 8px, transparent 8px 22px);
+    opacity:.9;
+  }
+  .tread.dark{background-image: repeating-linear-gradient(115deg, var(--asphalt) 0 8px, transparent 8px 22px);}
+
+  /* NAV */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:var(--asphalt);
+    border-bottom:3px solid var(--amber);
+  }
+  nav.wrap{
+    display:flex; align-items:center; justify-content:space-between;
+    height:76px;
+  }
+  .logo{
+    display:flex; flex-direction:column; color:var(--chalk);
+  }
+  .logo strong{font-family:'Oswald'; font-size:22px; letter-spacing:.03em; font-weight:700;}
+  .logo span{font-family:'Space Mono'; font-size:11px; color:var(--amber); letter-spacing:.08em;}
+  .nav-links{display:flex; gap:28px; align-items:center;}
+  .nav-links a{
+    color:var(--chalk-dim); font-size:14px; font-weight:500;
+    padding:6px 2px; border-bottom:2px solid transparent;
+  }
+  .nav-links a:hover{border-color:var(--amber); color:#fff;}
+  .nav-cta{
+    background:var(--amber); color:var(--asphalt); font-weight:700;
+    padding:10px 18px; border-radius:var(--radius); font-size:14px;
+    display:flex; align-items:center; gap:8px;
+  }
+  .nav-cta:hover{background:#fff;}
+  .burger{display:none; background:none; border:0; color:var(--chalk); font-size:26px; cursor:pointer;}
+  @media (max-width:860px){
+    .nav-links{
+      position:absolute; top:76px; left:0; right:0; background:var(--asphalt);
+      flex-direction:column; align-items:stretch; padding:12px 24px 20px; gap:4px;
+      border-bottom:3px solid var(--amber);
+      display:none;
+    }
+    .nav-links.open{display:flex;}
+    .nav-links a{padding:12px 0; border-bottom:1px solid #333;}
+    .nav-cta{display:none;}
+    .burger{display:block;}
+  }
+
+  /* HERO */
+  .hero{
+    position:relative; background:var(--asphalt); color:var(--chalk);
+    overflow:hidden; padding:76px 0 64px;
+  }
+  .hero::before{
+    content:""; position:absolute; inset:0;
+    background-image: repeating-linear-gradient(115deg, rgba(245,166,35,.07) 0 10px, transparent 10px 28px);
+    pointer-events:none;
+  }
+  .hero-grid{
+    position:relative; display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center;
+  }
+  @media (max-width:920px){ .hero-grid{grid-template-columns:1fr;} }
+  .hero .eyebrow{
+    color:var(--amber); font-size:13px; letter-spacing:.12em; margin-bottom:14px; font-weight:600;
+  }
+  .hero h1{
+    font-size:clamp(34px,5vw,54px); line-height:1.05; font-weight:700; margin-bottom:18px;
+  }
+  .hero h1 em{color:var(--amber); font-style:normal;}
+  .hero p.lede{
+    color:var(--steel); font-size:17px; max-width:520px; margin-bottom:28px;
+  }
+  .hero-ctas{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn{
+    display:inline-flex; align-items:center; gap:10px;
+    padding:15px 26px; font-weight:700; font-size:15px; border-radius:var(--radius);
+    border:2px solid transparent; cursor:pointer; font-family:'Work Sans';
+  }
+  .btn-primary{background:var(--amber); color:var(--asphalt);}
+  .btn-primary:hover{background:#fff;}
+  .btn-outline{border-color:var(--chalk-dim); color:var(--chalk);}
+  .btn-outline:hover{border-color:var(--amber); color:var(--amber);}
+  .btn-dark{background:var(--asphalt); color:var(--chalk); border-color:var(--asphalt);}
+  .btn-dark:hover{background:var(--rubber);}
+
+  .trust-strip{
+    position:relative; display:flex; gap:28px; flex-wrap:wrap; margin-top:36px;
+    padding-top:24px; border-top:1px solid #33343a;
+  }
+  .trust-item{display:flex; align-items:center; gap:10px; color:var(--chalk-dim); font-size:13px;}
+  .trust-item .dot{width:8px; height:8px; background:var(--amber); border-radius:50%; flex:none;}
+
+  /* HERO card (mini quote widget) */
+  .hero-card{
+    position:relative; background:var(--rubber); border:1px solid #3a3b42; border-radius:4px;
+    padding:26px; box-shadow:0 20px 50px rgba(0,0,0,.35);
+  }
+  .hero-card h3{color:#fff; font-size:18px; margin-bottom:4px;}
+  .hero-card p{color:var(--steel); font-size:13px; margin-bottom:18px;}
+  .field{margin-bottom:14px;}
+  .field label{display:block; font-size:12px; color:var(--steel); margin-bottom:6px; text-transform:uppercase; letter-spacing:.05em; font-weight:600;}
+  .field select, .field input{
+    width:100%; padding:12px 12px; background:var(--asphalt-2); border:1px solid #43444c; color:#fff;
+    border-radius:var(--radius); font-size:14px; font-family:'Work Sans';
+  }
+  .field select:focus, .field input:focus{outline:2px solid var(--amber); border-color:var(--amber);}
+  .field-row{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+
+  /* SECTION generic */
+  section{padding:72px 0;}
+  .section-head{max-width:640px; margin-bottom:40px;}
+  .section-head .eyebrow{color:var(--amber-dim); margin-bottom:8px;}
+  .section-head h2{font-size:clamp(26px,3.4vw,36px); font-weight:700; color:var(--ink); margin-bottom:12px;}
+  .section-head p{color:#5a5a5a; font-size:16px;}
+  .on-dark .section-head h2{color:#fff;}
+  .on-dark .section-head p{color:var(--steel);}
+
+  /* BRANDS */
+  .brand-strip{background:#fff; padding:36px 0; border-top:1px solid #e5e1d5; border-bottom:1px solid #e5e1d5;}
+  .brand-row{display:flex; align-items:center; justify-content:space-between; gap:32px; flex-wrap:wrap;}
+  .brand-row img{height:34px; width:auto; object-fit:contain; filter:grayscale(1); opacity:.65; transition:.2s;}
+  .brand-row img:hover{filter:none; opacity:1;}
+
+  /* VEHICLE TABS */
+  .vehicle-tabs{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:32px;}
+  .vtab{
+    background:#fff; border:1px solid #ddd8c8; padding:10px 16px; border-radius:var(--radius);
+    cursor:pointer; font-family:'Space Mono'; font-size:12.5px; font-weight:700; letter-spacing:.03em;
+    color:#555; display:flex; flex-direction:column; align-items:flex-start; gap:2px;
+  }
+  .vtab .vname{font-family:'Oswald'; font-size:14px; text-transform:uppercase; color:var(--ink); letter-spacing:.02em;}
+  .vtab .vspec{color:var(--amber-dim);}
+  .vtab.active{border-color:var(--amber); background:#fffaf0; box-shadow:inset 0 0 0 1px var(--amber);}
+  .vpanel{display:none;}
+  .vpanel.active{display:block;}
+  .brand-cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:14px;}
+  .brand-card{
+    background:#fff; border:1px solid #e5e1d5; border-radius:var(--radius); padding:18px;
+  }
+  .brand-card .bname{font-family:'Oswald'; font-size:16px; text-transform:uppercase; margin-bottom:4px;}
+  .brand-card .btag{color:#777; font-size:13px;}
+
+  /* WHY US */
+  .why-us{background:var(--asphalt); color:var(--chalk);}
+  .why-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:#33343a; border:1px solid #33343a;}
+  @media (max-width:860px){ .why-grid{grid-template-columns:repeat(2,1fr);} }
+  .why-card{background:var(--asphalt); padding:28px 24px;}
+  .why-card .num{font-family:'Space Mono'; color:var(--amber); font-size:13px; margin-bottom:10px;}
+  .why-card h3{font-size:17px; margin-bottom:8px; color:#fff; text-transform:none; font-family:'Work Sans'; font-weight:700;}
+  .why-card p{color:var(--steel); font-size:14px;}
+
+  /* TESTIMONIALS */
+  .reviews-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media (max-width:900px){ .reviews-grid{grid-template-columns:1fr;} }
+  .review-card{
+    background:#fff; border:1px solid #e5e1d5; border-radius:var(--radius); padding:24px;
+    display:flex; flex-direction:column; gap:14px;
+  }
+  .stars{color:var(--amber); font-size:15px; letter-spacing:2px;}
+  .review-card p.quote{color:#3a3a3a; font-size:14.5px;}
+  .review-who{display:flex; justify-content:space-between; align-items:baseline; font-size:13px; color:#777; border-top:1px solid #eee; padding-top:12px;}
+  .review-who strong{color:var(--ink);}
+  .review-note{
+    grid-column:1 / -1; font-size:12.5px; color:#a08; background:#fff7e6; border:1px dashed var(--amber);
+    padding:10px 14px; border-radius:var(--radius); color:#8a5a00;
+  }
+
+  /* SERVICE / REGISTER */
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:start;}
+  @media (max-width:900px){ .two-col{grid-template-columns:1fr;} }
+  .service-list li{display:flex; gap:12px; margin-bottom:16px; align-items:flex-start;}
+  .service-list .tick{
+    width:22px; height:22px; background:var(--amber); color:var(--asphalt); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:700; flex:none; margin-top:2px;
+  }
+  .service-list h4{font-size:15px; margin-bottom:2px; font-weight:700;}
+  .service-list p{font-size:13.5px; color:#666;}
+
+  .card-form{
+    background:#fff; border:1px solid #e5e1d5; border-radius:4px; padding:28px; box-shadow:0 8px 30px rgba(0,0,0,.05);
+  }
+  .card-form h3{font-size:19px; margin-bottom:6px;}
+  .card-form p.sub{color:#777; font-size:13.5px; margin-bottom:20px;}
+  .card-form .field select, .card-form .field input, .card-form .field textarea{
+    background:#faf9f5; border:1px solid #ddd8c8; color:var(--ink);
+  }
+  .card-form .field label{color:#888;}
+
+  /* QUOTE SECTION */
+  .quote-section{background:var(--chalk-dim);}
+
+  /* CONTACT */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid #33343a;}
+  @media (max-width:900px){ .contact-grid{grid-template-columns:1fr;} }
+  .contact-info{background:var(--asphalt); color:var(--chalk); padding:36px;}
+  .contact-info h3{color:#fff; font-size:20px; margin-bottom:18px;}
+  .contact-row{display:flex; gap:12px; margin-bottom:16px; font-size:14px; color:var(--steel);}
+  .contact-row strong{display:block; color:#fff; font-size:13px; text-transform:uppercase; letter-spacing:.04em; margin-bottom:2px; font-family:'Oswald'; font-weight:500;}
+  .map-wrap iframe{width:100%; height:100%; min-height:340px; border:0; display:block;}
+
+  footer{background:var(--asphalt); color:var(--steel); padding:28px 0; font-size:13px;}
+  .foot-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+
+  /* WhatsApp float */
+  .wa-float{
+    position:fixed; bottom:22px; right:22px; z-index:60;
+    background:#25D366; width:58px; height:58px; border-radius:50%;
+    display:flex; align-items:center; justify-content:center; box-shadow:0 6px 20px rgba(0,0,0,.3);
+  }
+  .wa-float svg{width:28px; height:28px; fill:#fff;}
+
+  .hidden-field{position:absolute; left:-9999px;}
+
+  .success-msg{display:none; background:#eafaf1; border:1px solid var(--ok); color:#1e6b45; padding:14px 16px; border-radius:var(--radius); font-size:14px; margin-top:14px;}
+</style>
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<header>
+  <nav class="wrap">
+    <a href="#top" class="logo">
+      <strong>ESSKAY TRADING</strong>
+      <span>MULTI-BRAND TYRE DEALER · TRICHY</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#vehicles">Vehicles</a>
+      <a href="#why-us">Why Us</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#register">Tyre Care</a>
+      <a href="#contact">Contact</a>
+      <a href="#quote" class="nav-cta">Get Quote →</a>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">CAR · BIKE · TRUCK · TRACTOR · OTR TYRES</div>
+      <h1>Grip you can trust,<br><em>fitted right</em> in Trichy.</h1>
+      <p class="lede">Genuine CEAT, Apollo, JK Tyre, Michelin, Kelly, Goodyear &amp; Metro tyres. Free fitting &amp; balancing, GST invoice, and 8+ years supplying Trichy — both in-store and via Amazon &amp; Flipkart.</p>
+      <div class="hero-ctas">
+        <a href="https://wa.me/919443707405?text=Hi%20Esskay%20Trading%2C%20I%20need%20a%20tyre%20quote" class="btn btn-primary" target="_blank" rel="noopener">WhatsApp for Instant Quote</a>
+        <a href="#vehicles" class="btn btn-outline">See Tyres by Vehicle</a>
+      </div>
+      <div class="trust-strip">
+        <div class="trust-item"><span class="dot"></span>8+ yrs in business</div>
+        <div class="trust-item"><span class="dot"></span>GSTIN registered</div>
+        <div class="trust-item"><span class="dot"></span>Free fitting &amp; balancing</div>
+        <div class="trust-item"><span class="dot"></span>7 authorised brands</div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Check Your Tyre Price</h3>
+      <p>Tell us your vehicle — we'll reply with price &amp; stock on WhatsApp, usually within the hour.</p>
+      <form name="quick-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" id="quickForm">
+        <input type="hidden" name="form-name" value="quick-quote">
+        <p class="hidden-field"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="field">
+          <label for="qv">Vehicle Type</label>
+          <select id="qv" name="vehicle_type" required>
+            <option value="">Select vehicle</option>
+            <option>Car</option>
+            <option>Bike / Scooter</option>
+            <option>Truck / Bus</option>
+            <option>LCV / SCV</option>
+            <option>Tractor</option>
+            <option>OTR (JCB / Crane)</option>
+          </select>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="qname">Your Name</label>
+            <input id="qname" name="name" type="text" placeholder="Name" required>
+          </div>
+          <div class="field">
+            <label for="qphone">Phone / WhatsApp</label>
+            <input id="qphone" name="phone" type="tel" placeholder="10-digit number" required pattern="[0-9]{10}">
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Request Callback</button>
+        <div class="success-msg" id="quickSuccess">Thanks! We'll call or WhatsApp you shortly.</div>
+      </form>
+    </div>
+  </div>
+</section>
+<div class="tread"></div>
+
+<!-- ================= BRAND STRIP ================= -->
+<div class="brand-strip">
+  <div class="wrap brand-row">
+    <img src="https://esskaytrading.netlify.app/ceat.png" alt="CEAT Tyres">
+    <img src="https://esskaytrading.netlify.app/apollo.png" alt="Apollo Tyres">
+    <img src="https://esskaytrading.netlify.app/jk.png" alt="JK Tyre">
+    <img src="https://esskaytrading.netlify.app/kelly.png" alt="Kelly Tyres">
+    <img src="https://esskaytrading.netlify.app/goodyear.png" alt="Goodyear Tyres">
+    <img src="https://esskaytrading.netlify.app/michelin.png" alt="Michelin Bike Tyres">
+    <img src="https://esskaytrading.netlify.app/metro.png" alt="Metro Tyres">
+  </div>
+</div>
+
+<!-- ================= VEHICLES / BRANDS BY TYPE ================= -->
+<section id="vehicles">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow spec-label">SHOP <span class="slash">/</span> BY VEHICLE</div>
+      <h2>Find tyres for your vehicle</h2>
+      <p>Every vehicle type we stock, with the brands available for it. Tap a category to see options — or just WhatsApp your vehicle number and we'll tell you the exact fit.</p>
+    </div>
+
+    <div class="vehicle-tabs" id="vtabs">
+      <div class="vtab active" data-target="car"><span class="vname">Car</span><span class="vspec">5 brands</span></div>
+      <div class="vtab" data-target="bike"><span class="vname">Bike &amp; Scooter</span><span class="vspec">5 brands</span></div>
+      <div class="vtab" data-target="truck"><span class="vname">Truck &amp; Bus</span><span class="vspec">2 brands</span></div>
+      <div class="vtab" data-target="lcv"><span class="vname">LCV &amp; SCV</span><span class="vspec">3 brands</span></div>
+      <div class="vtab" data-target="tractor"><span class="vname">Tractor</span><span class="vspec">2 brands</span></div>
+      <div class="vtab" data-target="otr"><span class="vname">OTR</span><span class="vspec">JCB / Crane</span></div>
+    </div>
+
+    <div class="vpanel active" id="panel-car">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">CEAT</div><div class="btag">Passenger car radials</div></div>
+        <div class="brand-card"><div class="bname">Apollo</div><div class="btag">Passenger car radials</div></div>
+        <div class="brand-card"><div class="bname">JK Tyre</div><div class="btag">Passenger car radials</div></div>
+        <div class="brand-card"><div class="bname">Kelly</div><div class="btag">Budget-friendly range</div></div>
+        <div class="brand-card"><div class="bname">Goodyear</div><div class="btag">Premium touring</div></div>
+      </div>
+    </div>
+    <div class="vpanel" id="panel-bike">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">Michelin</div><div class="btag">Bike &amp; scooter</div></div>
+        <div class="brand-card"><div class="bname">CEAT</div><div class="btag">Bike &amp; scooter</div></div>
+        <div class="brand-card"><div class="bname">Apollo</div><div class="btag">Bike &amp; scooter</div></div>
+        <div class="brand-card"><div class="bname">JK Tyre</div><div class="btag">Bike &amp; scooter</div></div>
+        <div class="brand-card"><div class="bname">Metro</div><div class="btag">Bike &amp; scooter</div></div>
+      </div>
+    </div>
+    <div class="vpanel" id="panel-truck">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">CEAT</div><div class="btag">Truck &amp; bus</div></div>
+        <div class="brand-card"><div class="bname">JK Tyre</div><div class="btag">Truck &amp; bus</div></div>
+      </div>
+    </div>
+    <div class="vpanel" id="panel-lcv">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">CEAT</div><div class="btag">LCV / SCV</div></div>
+        <div class="brand-card"><div class="bname">Apollo</div><div class="btag">LCV / SCV</div></div>
+        <div class="brand-card"><div class="bname">JK Tyre</div><div class="btag">LCV / SCV</div></div>
+      </div>
+    </div>
+    <div class="vpanel" id="panel-tractor">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">Apollo</div><div class="btag">Tractor / farm</div></div>
+        <div class="brand-card"><div class="bname">JK Tyre</div><div class="btag">Tractor / farm</div></div>
+      </div>
+    </div>
+    <div class="vpanel" id="panel-otr">
+      <div class="brand-cards">
+        <div class="brand-card"><div class="bname">Apollo</div><div class="btag">OTR / earthmover</div></div>
+        <div class="brand-card"><div class="bname">JCB / Crane</div><div class="btag">Construction vehicles</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="tread dark"></div>
+
+<!-- ================= WHY US ================= -->
+<section class="why-us" id="why-us">
+  <div class="wrap on-dark">
+    <div class="section-head">
+      <div class="eyebrow spec-label">WHY US <span class="slash">/</span> ESSKAY</div>
+      <h2>Why Trichy buys tyres from us</h2>
+      <p>Not just a shop — a track record. Here's what backs every tyre we sell.</p>
+    </div>
+  </div>
+  <div class="why-grid">
+    <div class="why-card">
+      <div class="num">01</div>
+      <h3>8+ Years, Online &amp; Offline</h3>
+      <p>Selling genuine tyres through Amazon, Flipkart and our Trichy store since day one — we know pricing, and we don't sell seconds.</p>
+    </div>
+    <div class="why-card">
+      <div class="num">02</div>
+      <h3>Free Fitting &amp; Balancing</h3>
+      <p>Every tyre bought at Esskay is fitted and wheel-balanced on the spot, at no extra charge.</p>
+    </div>
+    <div class="why-card">
+      <div class="num">03</div>
+      <h3>GST Invoice, Every Time</h3>
+      <p>GSTIN 33AAGFE1795A1ZT. Proper billing for personal vehicles, fleets and business claims.</p>
+    </div>
+    <div class="why-card">
+      <div class="num">04</div>
+      <h3>7 Brands Under One Roof</h3>
+      <p>From budget to premium — CEAT, Apollo, JK Tyre, Kelly, Goodyear, Michelin and Metro, matched to your budget.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow spec-label">TRUST <span class="slash">/</span> REVIEWS</div>
+      <h2>What customers say</h2>
+      <p>Real feedback from Trichy customers — swap in your latest Google reviews here.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-note">⚠ Placeholder reviews — replace with real customer quotes (with permission) or pull live from your Google Business Profile before launch.</div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"[Add a real customer quote here — e.g. how fast the fitting was, or price compared to elsewhere.]"</p>
+        <div class="review-who"><strong>Customer Name</strong><span>Car tyres · Trichy</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"[Add a real customer quote here — e.g. their experience with a truck fleet order.]"</p>
+        <div class="review-who"><strong>Customer Name</strong><span>Truck fleet · Trichy</span></div>
+      </div>
+      <div class="review-card">
+        <div class="stars">★★★★★</div>
+        <p class="quote">"[Add a real customer quote here — e.g. repeat customer over several years.]"</p>
+        <div class="review-who"><strong>Customer Name</strong><span>Bike tyres · Trichy</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="tread"></div>
+
+<!-- ================= SERVICE / REGISTER (repeat sales) ================= -->
+<section id="register" style="background:#fff;">
+  <div class="wrap two-col">
+    <div>
+      <div class="eyebrow spec-label">AFTER THE SALE <span class="slash">/</span> CARE</div>
+      <h2 style="font-size:28px; font-weight:700; margin-bottom:14px;">We don't disappear after the fitting.</h2>
+      <p style="color:#666; margin-bottom:26px;">Register your tyre and we'll WhatsApp you when it's time for rotation, alignment, or replacement — no need to remember dates yourself.</p>
+      <ul class="service-list" style="list-style:none;">
+        <li><span class="tick">✓</span><div><h4>Rotation &amp; alignment reminders</h4><p>We track your fitting date and nudge you at the right interval.</p></div></li>
+        <li><span class="tick">✓</span><div><h4>Replacement due alerts</h4><p>Get notified as your tyres approach end-of-life, before it becomes a safety issue.</p></div></li>
+        <li><span class="tick">✓</span><div><h4>Referral rewards</h4><p>Send a friend our way — ask in-store or on WhatsApp about the current referral offer.</p></div></li>
+        <li><span class="tick">✓</span><div><h4>Puncture &amp; repair support</h4><p>Existing customers get priority slots for puncture repair and balancing.</p></div></li>
+      </ul>
+    </div>
+
+    <div class="card-form">
+      <h3>Register Your Tyre</h3>
+      <p class="sub">Takes 30 seconds. We'll only WhatsApp you for genuine service reminders.</p>
+      <form name="tyre-register" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" id="registerForm">
+        <input type="hidden" name="form-name" value="tyre-register">
+        <p class="hidden-field"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="field-row">
+          <div class="field"><label for="rname">Name</label><input id="rname" name="name" required></div>
+          <div class="field"><label for="rphone">Phone</label><input id="rphone" name="phone" type="tel" pattern="[0-9]{10}" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="rvehno">Vehicle Number</label><input id="rvehno" name="vehicle_number" placeholder="TN 45 XX 1234" required></div>
+          <div class="field"><label for="rdate">Fitting Date</label><input id="rdate" name="fitting_date" type="date" required></div>
+        </div>
+        <div class="field"><label for="rbrand">Tyre Brand Fitted</label>
+          <select id="rbrand" name="brand" required>
+            <option value="">Select brand</option>
+            <option>CEAT</option><option>Apollo</option><option>JK Tyre</option>
+            <option>Kelly</option><option>Goodyear</option><option>Michelin</option><option>Metro</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-dark" style="width:100%; justify-content:center;">Register Tyre</button>
+        <div class="success-msg" id="registerSuccess">Registered — we'll be in touch when service is due.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FULL QUOTE FORM ================= -->
+<section class="quote-section" id="quote">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow spec-label">GET A QUOTE <span class="slash">/</span> FORM</div>
+      <h2>Get your tyre quote</h2>
+      <p>Fill this in with as much detail as you have — the more we know, the more accurate the price on the first reply.</p>
+    </div>
+    <div class="card-form" style="max-width:640px;">
+      <form name="tyre-quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html" id="quoteForm">
+        <input type="hidden" name="form-name" value="tyre-quote">
+        <p class="hidden-field"><label>Don't fill this out: <input name="bot-field"></label></p>
+        <div class="field-row">
+          <div class="field"><label for="fname">Name</label><input id="fname" name="name" required></div>
+          <div class="field"><label for="fphone">Phone / WhatsApp</label><input id="fphone" name="phone" type="tel" pattern="[0-9]{10}" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fvtype">Vehicle Type</label>
+            <select id="fvtype" name="vehicle_type" required>
+              <option value="">Select</option>
+              <option>Car</option><option>Bike</option><option>Scooter</option>
+              <option>Truck</option><option>LCV</option><option>SCV</option><option>Tractor</option><option>OTR</option>
+            </select>
+          </div>
+          <div class="field"><label for="fbrand">Preferred Brand</label>
+            <select id="fbrand" name="brand">
+              <option value="">Any / Recommend me</option>
+              <option>CEAT</option><option>Apollo</option><option>JK Tyre</option>
+              <option>Kelly</option><option>Goodyear</option><option>Michelin</option><option>Metro</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fvehno">Vehicle Number (optional)</label><input id="fvehno" name="vehicle_number" placeholder="TN 45 XX 1234"></div>
+          <div class="field"><label for="fsize">Tyre Size, if known</label><input id="fsize" name="tyre_size" placeholder="e.g. 185/65 R15"></div>
+        </div>
+        <div class="field"><label for="fmsg">Anything else?</label><textarea id="fmsg" name="message" rows="3" style="width:100%; padding:12px; border:1px solid #ddd8c8; border-radius:2px; background:#faf9f5; font-family:'Work Sans';"></textarea></div>
+        <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Request Quote</button>
+        <div class="success-msg" id="quoteSuccess">Thanks — we'll send your quote on WhatsApp / call shortly.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact" style="padding-top:0;">
+  <div class="wrap">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3>Visit Our Store</h3>
+        <div class="contact-row">
+          <div><strong>Address</strong>No.4, Opp G Corner, Chennai Bye Pass Road,<br>Subramaniapuram, TVS Tollgate,<br>Trichy – 620020</div>
+        </div>
+        <div class="contact-row"><div><strong>WhatsApp</strong>+91 94437 07405</div></div>
+        <div class="contact-row"><div><strong>Office</strong>+91 94866 76860</div></div>
+        <div class="contact-row"><div><strong>Hours</strong>Mon–Sat, 9:30 AM – 8:00 PM</div></div>
+        <div class="contact-row"><div><strong>GSTIN</strong>33AAGFE1795A1ZT</div></div>
+        <a href="https://wa.me/919443707405?text=Hello%20Esskay%20Trading%2C%20I%20need%20a%20tyre%20quote" class="btn btn-primary" style="margin-top:10px;" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.2751846345595!2d78.69922811168402!3d10.790223089314996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baaf4d87d320d45%3A0x9c7b8b3bec96a85f!2sEsskay%20Trading!5e0!3m2!1sen!2sin!4v1773314074925!5m2!1sen!2sin" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Esskay Trading location"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>© <span id="year"></span> Esskay Trading — Multi-Brand Tyre Dealer, Trichy</span>
+    <span>GSTIN: 33AAGFE1795A1ZT</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/919443707405?text=Hello%20Esskay%20Trading%2C%20I%20need%20a%20tyre%20quote" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.28-1.38a9.9 9.9 0 0 0 4.76 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 1.67c2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.42 5.82c0 4.54-3.7 8.24-8.25 8.24a8.3 8.3 0 0 1-4.2-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.23 8.23 0 0 1-1.26-4.38c0-4.55 3.7-8.23 8.26-8.23m-4.72 4.5c-.16 0-.42.06-.64.3-.22.24-.85.83-.85 2.02s.87 2.34 1 2.5c.12.16 1.7 2.66 4.2 3.65 2.06.82 2.48.66 2.93.62.45-.04 1.44-.59 1.64-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28-.24-.12-1.44-.71-1.66-.79-.22-.08-.39-.12-.55.12-.16.24-.63.79-.77.95-.14.16-.28.18-.52.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.2-1.43-1.34-1.67-.14-.24-.02-.37.1-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.36-.77-1.86-.2-.48-.4-.42-.55-.42h-.47" /></svg>
+</a>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Mobile nav toggle
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Vehicle tabs
+  const tabs = document.querySelectorAll('.vtab');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      document.querySelectorAll('.vpanel').forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      document.getElementById('panel-' + tab.dataset.target).classList.add('active');
+    });
+  });
+
+  // Graceful inline success (works alongside Netlify's own redirect once deployed with a thank-you page)
+  function handleAjaxSubmit(formId, successId){
+    const form = document.getElementById(formId);
+    if(!form) return;
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      const data = new FormData(form);
+      fetch('/', { method: 'POST', body: new URLSearchParams(data) })
+        .then(() => {
+          document.getElementById(successId).style.display = 'block';
+          form.reset();
+        })
+        .catch(() => { document.getElementById(successId).style.display = 'block'; form.reset(); });
+    });
+  }
+  handleAjaxSubmit('quickForm', 'quickSuccess');
+  handleAjaxSubmit('registerForm', 'registerSuccess');
+  handleAjaxSubmit('quoteForm', 'quoteSuccess');
+</script>
+
+</body>
+</html>
